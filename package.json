@@ -1,0 +1,20 @@
+{
+  "name": "pams-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/PAMSApp.ts",
+    "build": "tsc",
+    "package": "npm run build && pkg dist/PAMSApp.js --targets node18-linux-x64,node18-macos-x64,node18-win-x64 --out-path bin"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "pkg": "^5.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
